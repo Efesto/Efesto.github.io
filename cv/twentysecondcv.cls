@@ -62,6 +62,7 @@
 	\addtolength\TotalSectionLength{-\SectionTitleLength}% Subtract the section title width from the total width
 	\addtolength\TotalSectionLength{-2.22221pt}% Modifier to remove overfull box warning
 	\vspace{8pt}% Whitespace before the section title
+	\small
 	{\color{black!80} \huge #1 \rule[0.15\baselineskip]{\TotalSectionLength}{1pt}}% Print the title and auto-width rule
 }
 
@@ -100,7 +101,6 @@
 		\end{flushleft}
 	}
 }
-
 %----------------------------------------------------------------------------------------
 %	 SIDEBAR LAYOUT
 %----------------------------------------------------------------------------------------
@@ -155,12 +155,10 @@
 
 		%------------------------------------------------
 
-		\profilesection{Skills}
+		\profilesection{Skills \& Buzzwords}
 
-		\skills
 		\skillstext
 		\scriptsize
-		(*)The skill scale is from 0 (Fundamental Awareness) to 6 (Expert).
 
 		%------------------------------------------------
 
@@ -225,8 +223,9 @@
 }
 
 \newcommand{\twentyitem}[4]{%
-	#1&\parbox[t]{0.83\textwidth}{%
+	#1&\parbox[t]{0.85\textwidth}{%
 		\textbf{#2}%
+		\small
 		\hfill%
 		{\footnotesize#3}\\%
 		#4\vspace{\parsep}%
